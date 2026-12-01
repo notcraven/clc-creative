@@ -1,0 +1,24 @@
+name: Fetch images from Squarespace
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download any missing images
+        run: |
+          if [ -f images/logo.png ] && [ "${{ github.event_name }}" = "push" ]; then
+            echo "Images already present."; exit 0
+          fi
+          bash fetch-images.sh
+      - name: Commit images
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add images
+          git diff --cached --quiet && echo "Nothing to commit." || (git commit -m "Add site images from Squarespace" && git push)
