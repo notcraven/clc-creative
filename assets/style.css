@@ -256,3 +256,28 @@ h4 { font-size: clamp(1.25rem, 2vw, 1.65rem); letter-spacing: -0.03em; line-heig
 .proj-nav { display: flex; justify-content: space-between; gap: 2rem; flex-wrap: wrap; margin-top: 4rem; font-family: var(--serif); font-weight: 700; font-size: 1.4rem; }
 .proj-nav a { text-decoration: none; }
 .proj-nav a:hover { text-decoration: underline; }
+
+/* Marquee pause control (WCAG 2.2.2) */
+.marquee { position: relative; }
+.marquee.paused .marquee-track { animation-play-state: paused; }
+.marquee-toggle {
+  position: absolute; right: 0.75rem; top: 50%; transform: translateY(-50%); z-index: 2;
+  background: var(--black); color: var(--cream); border: 2px solid var(--cream); border-radius: 45px 0;
+  font: inherit; font-size: 0.85rem; padding: 0.35rem 0.9rem; cursor: pointer;
+}
+.marquee-toggle:hover { background: var(--cream); color: var(--black); }
+@media (prefers-reduced-motion: reduce) { .marquee-toggle { display: none; } }
+
+/* FAQ */
+.faq { margin-top: 2rem; max-width: 52rem; }
+.faq details { border-top: 2px solid #333; }
+.faq details:last-child { border-bottom: 2px solid #333; }
+.faq summary {
+  cursor: pointer; list-style: none; padding: 1.25rem 2.5rem 1.25rem 0; position: relative;
+  font-family: var(--serif); font-weight: 700; font-size: clamp(1.2rem, 2vw, 1.45rem); letter-spacing: -0.03em;
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; position: absolute; right: 0.25rem; top: 1.1rem; color: var(--yellow); font-size: 1.6rem; line-height: 1; }
+.faq details[open] summary::after { content: "–"; }
+.faq details p { padding: 0 0 1.5rem; max-width: 44rem; }
+.faq a { color: var(--yellow); }

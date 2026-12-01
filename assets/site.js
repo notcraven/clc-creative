@@ -23,3 +23,15 @@
     });
   }
 })();
+
+// Pause/play for the scrolling banner
+(function () {
+  var m = document.getElementById('marquee');
+  var b = document.getElementById('marquee-toggle');
+  if (!m || !b) return;
+  b.addEventListener('click', function () {
+    var paused = m.classList.toggle('paused');
+    b.setAttribute('aria-pressed', String(paused));
+    b.firstChild.nodeValue = paused ? 'Play' : 'Pause';
+  });
+})();
