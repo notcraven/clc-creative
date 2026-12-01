@@ -10,7 +10,7 @@ The images came from Squarespace's servers. A one-time GitHub Action (`.github/w
 
 The site is live for preview at https://notcraven.github.io/clc-creative/ . When you're happy with it:
 
-1. Repo Settings > Pages > Custom domain: enter `clc-creative.com` and save. (This adds a `CNAME` file to the repo.)
+1. The `CNAME` file in this repo tells GitHub Pages to serve the site at clc-creative.com.
 2. At your domain registrar, replace the Squarespace DNS records:
    - Four `A` records for `@`: 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
    - One `CNAME` record for `www`: `<your-github-username>.github.io`
