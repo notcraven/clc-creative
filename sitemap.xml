@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.clc-creative.com/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://www.clc-creative.com/the-problem/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://www.clc-creative.com/packages/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://www.clc-creative.com/about/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://www.clc-creative.com/portfolio/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://www.clc-creative.com/portfolio/spoon-ledger/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://www.clc-creative.com/portfolio/crosslight-therapy-collective/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://www.clc-creative.com/portfolio/willowmere-therapy-for-women/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://www.clc-creative.com/portfolio/yankas-run/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://www.clc-creative.com/portfolio/the-difference-counseling/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://www.clc-creative.com/portfolio/respawn-therapy/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://www.clc-creative.com/</loc><lastmod>2026-12-02</lastmod><priority>1.0</priority></url>
+  <url><loc>https://www.clc-creative.com/the-problem/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.clc-creative.com/packages/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.clc-creative.com/about/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.clc-creative.com/portfolio/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.clc-creative.com/portfolio/spoon-ledger/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.clc-creative.com/portfolio/crosslight-therapy-collective/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.clc-creative.com/portfolio/willowmere-therapy-for-women/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.clc-creative.com/portfolio/yankas-run/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.clc-creative.com/portfolio/the-difference-counseling/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.clc-creative.com/portfolio/respawn-therapy/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
 </urlset>
