@@ -281,3 +281,7 @@ h4 { font-size: clamp(1.25rem, 2vw, 1.65rem); letter-spacing: -0.03em; line-heig
 .faq details[open] summary::after { content: "–"; }
 .faq details p { padding: 0 0 1.5rem; max-width: 44rem; }
 .faq a { color: var(--yellow); }
+
+/* Contact page */
+.contact-list { padding-left: 1.25rem; margin: 1rem 0 1.5rem; font-size: 1.1rem; }
+.contact-list li { margin-bottom: 0.6rem; }
