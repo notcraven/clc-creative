@@ -1,3 +1,11 @@
+/* Self-hosted fonts (SIL Open Font License, see assets/fonts) */
+@font-face { font-family: "Averia Serif Libre"; font-style: normal; font-weight: 700; font-display: swap; src: url("fonts/averia-serif-libre-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Schibsted Grotesk"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/schibsted-grotesk-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Schibsted Grotesk"; font-style: italic; font-weight: 400; font-display: swap; src: url("fonts/schibsted-grotesk-latin-400-italic.woff2") format("woff2"); }
+@font-face { font-family: "Schibsted Grotesk"; font-style: normal; font-weight: 600; font-display: swap; src: url("fonts/schibsted-grotesk-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Schibsted Grotesk"; font-style: normal; font-weight: 700; font-display: swap; src: url("fonts/schibsted-grotesk-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Schibsted Grotesk"; font-style: italic; font-weight: 700; font-display: swap; src: url("fonts/schibsted-grotesk-latin-700-italic.woff2") format("woff2"); }
+
 /* CLC Creative — static rebuild of the Squarespace site */
 :root {
   --cream: #F7F6F3;
@@ -249,7 +257,7 @@ h4 { font-size: clamp(1.25rem, 2vw, 1.65rem); letter-spacing: -0.03em; line-heig
 .proj-grid a { text-decoration: none; }
 .proj-grid img { aspect-ratio: 16 / 10; object-fit: cover; object-position: top; width: 100%; margin-bottom: 1rem; transition: transform .2s ease; }
 .proj-grid a:hover img { transform: scale(1.015); }
-.proj-grid h3 { font-size: 1.65rem; margin: 0; }
+.proj-grid h2, .proj-grid h3 { font-size: 1.65rem; margin: 0; }
 .gallery { display: grid; gap: 2rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); margin-top: 3rem; }
 .gallery figure { margin: 0; }
 .gallery figcaption { font-size: 0.9rem; margin-top: 0.5rem; }
