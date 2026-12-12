@@ -293,3 +293,28 @@ h4 { font-size: clamp(1.25rem, 2vw, 1.65rem); letter-spacing: -0.03em; line-heig
 /* Contact page */
 .contact-list { padding-left: 1.25rem; margin: 1rem 0 1.5rem; font-size: 1.1rem; }
 .contact-list li { margin-bottom: 0.6rem; }
+
+/* Footer note */
+.footer-note { font-size: 0.9rem; opacity: 0.85; margin-top: 0.4rem; }
+
+/* Blog */
+.post-list { list-style: none; margin: 0; padding: 0; max-width: 52rem; }
+.post-card { padding: 2rem 0; border-top: 3px solid var(--black); }
+.post-card:first-child { border-top: 0; padding-top: 0; }
+.post-card h2 { font-size: clamp(1.6rem, 3vw, 2.3rem); margin-bottom: 0.4rem; }
+.post-card h2 a { text-decoration: none; }
+.post-card h2 a:hover { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 6px; }
+.post-meta { font-size: 0.95rem; color: #444; margin-bottom: 1rem; }
+.post-wrap { max-width: 46rem; }
+.post h1 { font-size: clamp(2.2rem, 4.6vw, 3.6rem); margin-bottom: 0.6rem; }
+.post h2 { font-size: clamp(1.5rem, 2.6vw, 2rem); margin: 2.75rem 0 0.9rem; }
+.post p, .post li { font-size: 1.125rem; line-height: 1.65; }
+.post ul, .post ol { padding-left: 1.4rem; margin: 0 0 1.25rem; }
+.post li { margin-bottom: 0.6rem; }
+.post a { color: var(--magenta); text-underline-offset: 3px; }
+.post .bg-magenta a { color: var(--yellow); }
+.post-crumb a { color: var(--black); text-decoration: none; font-weight: 600; }
+.post-crumb a:hover { text-decoration: underline; }
+.sources li, .more-posts li { font-size: 1rem; }
+.more-posts { margin-top: 3rem; }
+.more-posts h2 { font-size: 1.4rem; }
