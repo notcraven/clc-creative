@@ -318,3 +318,17 @@ h4 { font-size: clamp(1.25rem, 2vw, 1.65rem); letter-spacing: -0.03em; line-heig
 .sources li, .more-posts li { font-size: 1rem; }
 .more-posts { margin-top: 3rem; }
 .more-posts h2 { font-size: 1.4rem; }
+
+/* Monthly check-up */
+.care { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: clamp(2rem, 5vw, 4.5rem); align-items: start; }
+@media (max-width: 860px) { .care { grid-template-columns: 1fr; } }
+.care h2 { margin-bottom: 0.25rem; }
+.care-price { font-family: var(--serif); font-weight: 700; font-size: clamp(2rem, 4vw, 2.8rem); letter-spacing: -0.04em; color: var(--magenta); margin-bottom: 1rem; }
+.care-price span { font-family: var(--sans); font-weight: 400; font-size: 1.1rem; letter-spacing: -0.02em; color: var(--black); }
+.care-list { list-style: none; margin: 0; padding: 0; border: 4px solid var(--black); }
+.care-list li { padding: 1.4rem 1.6rem; font-size: 1.05rem; }
+.care-list li + li { border-top: 2px solid var(--black); }
+.care-list li:nth-child(1) { background: var(--yellow); }
+.care-list li:nth-child(2) { background: var(--cream); }
+.care-list li:nth-child(3) { background: var(--yellow); }
+.care-list li:nth-child(4) { background: var(--cream); }
